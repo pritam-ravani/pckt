@@ -1,0 +1,8 @@
+{
+  "name": "SpendInspector",
+  "description": "Offline-first personal finance and SMS expense tracker with smart Indian bank parsing, duplicate detection, budgets, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
